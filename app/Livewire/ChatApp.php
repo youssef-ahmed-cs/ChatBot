@@ -22,7 +22,12 @@ class ChatApp extends Component
      */
     public function submit(): void
     {
+//        $this->validate([
+//            'prompt' => 'required|string|max:2500',
+//        ]);
+
         $text = GoogleAIAPI::callAPI($this->prompt);
-        dd($text);
+        $this->history[] = ['prompt' => $this->prompt, 'response' => $text];
+        return;
     }
 }
