@@ -9,7 +9,7 @@ class GoogleAIAPI
 {
     public static function callAPI(string $prompt): mixed
     {
-        $apiKey = env('GEMINI_API_KEY');
+        $apiKey = config('Gemini.gemini_api_key');
         if (!$apiKey) {
             throw new \RuntimeException('Error: Gemini API key is not configured.');
         }
