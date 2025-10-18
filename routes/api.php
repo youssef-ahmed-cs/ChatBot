@@ -30,3 +30,4 @@ Route::post('create-user', static function (Request $request) {
 
 Route::prefix('api/v1')->middleware(['throttle:30'])->group(base_path('routes/api_v1.php'));
 Route::prefix('api/v2')->middleware(['throttle:30'])->group(base_path('routes/api_v2.php'));
+

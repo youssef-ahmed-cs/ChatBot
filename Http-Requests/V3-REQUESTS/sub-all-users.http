@@ -1,5 +1,5 @@
 ### GET request to check all users for V2 API
-GET http://127.0.0.1:8000/api/api/v2/users
+GET http://127.0.0.1:8000/api/v3/users
 Accept: application/json
 Content-Type: application/json
 ###
